@@ -1,0 +1,6 @@
+.venv/
+data/
+notebooks/speeltuin.ipynb
+notebooks/eindopdracht.ipynb
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,8 @@
+torch
+torchvision
+torchmetrics
+torchinfo
+scikit-learn
+pandas
+matplotlib
+ipykernel
